@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a21955-eab5-7d75-92f8-910cceedd379",
-  "CreatedAt": "2026-11-26T19:29:50.773883251Z",
+  "ReportID": "01a22eb2-6ea1-7c9d-847c-574f95c45ade",
+  "CreatedAt": "2026-11-30T23:02:55.393828125Z",
   "ArtifactID": "sha256:df050c32b5641f3fec58d54fb7f99f38c8c4cb22db00b714a20b8c4384af14d9",
   "ArtifactName": "liquibase/liquibase:4.7.1",
   "ArtifactType": "container_image",
@@ -34872,7 +34872,7 @@
             "https://go.dev/issue/80481",
             "https://groups.google.com/g/golang-announce/c/94pEornpRlI",
             "https://linux.oracle.com/cve/CVE-2026-56859.html",
-            "https://linux.oracle.com/errata/ELSA-2026-98454.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98554.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-56859",
             "https://pkg.go.dev/vuln/GO-2026-6088",
             "https://ubuntu.com/security/notices/USN-8935-1",
