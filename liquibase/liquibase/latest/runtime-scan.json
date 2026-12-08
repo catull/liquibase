@@ -1,7 +1,7 @@
 {
   "SchemaVersion": 2,
-  "CreatedAt": "2026-12-07T20:43:07Z",
-  "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:ece0c6fd8580e833201b69f904cd2defb9042b1c",
+  "CreatedAt": "2026-12-08T19:27:57Z",
+  "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:2acb679006aca01152d69ffa8f627f33ce585d69",
   "ArtifactType": "container_image",
   "Scanner": {
     "Name": "Liquibase Runtime Check",
