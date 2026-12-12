@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a2630d-a1ff-7d2e-9309-a0a04d676642",
-  "CreatedAt": "2026-12-11T03:02:47.551865985Z",
+  "ReportID": "01a26830-d173-7d4d-adf7-e44af4a68ea0",
+  "CreatedAt": "2026-12-12T02:59:19.539874885Z",
   "ArtifactID": "sha256:d2ad381244ad087ec0c44faacfed4eef39240c2965f37afa23519688cb8ad01e",
   "ArtifactName": "liquibase/liquibase:4.33.0",
   "ArtifactType": "container_image",
@@ -12762,7 +12762,9 @@
             "CWE-270"
           ],
           "VendorSeverity": {
+            "alma": 3,
             "amazon": 3,
+            "oracle-oval": 3,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -12776,13 +12778,18 @@
           "References": [
             "https://access.redhat.com/errata/RHSA-2026:110819",
             "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
             "https://creativecommons.org/licenses/by/4.0/",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
             "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
@@ -12790,7 +12797,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-136270"
           ],
           "PublishedDate": "2026-12-08T18:22:36.737Z",
-          "LastModifiedDate": "2026-12-08T18:22:36.737Z"
+          "LastModifiedDate": "2026-12-11T18:23:09.797Z"
         },
         {
           "VulnerabilityID": "CVE-2026-136270",
@@ -12823,7 +12830,9 @@
             "CWE-270"
           ],
           "VendorSeverity": {
+            "alma": 3,
             "amazon": 3,
+            "oracle-oval": 3,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -12837,13 +12846,18 @@
           "References": [
             "https://access.redhat.com/errata/RHSA-2026:110819",
             "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
             "https://creativecommons.org/licenses/by/4.0/",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
             "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
@@ -12851,7 +12865,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-136270"
           ],
           "PublishedDate": "2026-12-08T18:22:36.737Z",
-          "LastModifiedDate": "2026-12-08T18:22:36.737Z"
+          "LastModifiedDate": "2026-12-11T18:23:09.797Z"
         },
         {
           "VulnerabilityID": "CVE-2026-45447",
@@ -13091,7 +13105,9 @@
             "CWE-270"
           ],
           "VendorSeverity": {
+            "alma": 3,
             "amazon": 3,
+            "oracle-oval": 3,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -13105,13 +13121,18 @@
           "References": [
             "https://access.redhat.com/errata/RHSA-2026:110819",
             "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
             "https://creativecommons.org/licenses/by/4.0/",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
             "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
@@ -13119,7 +13140,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-136270"
           ],
           "PublishedDate": "2026-12-08T18:22:36.737Z",
-          "LastModifiedDate": "2026-12-08T18:22:36.737Z"
+          "LastModifiedDate": "2026-12-11T18:23:09.797Z"
         },
         {
           "VulnerabilityID": "CVE-2026-45447",
