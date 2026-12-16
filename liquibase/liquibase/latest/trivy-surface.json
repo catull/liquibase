@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a277bb-c9b3-7647-b497-31a66efd4d12",
-  "CreatedAt": "2026-12-15T03:25:25.299412989Z",
+  "ReportID": "01a27cc4-9891-729c-865c-2cde69a26feb",
+  "CreatedAt": "2026-12-16T02:53:08.625172131Z",
   "ArtifactID": "sha256:e4d144fd389164111e664ec3ae1ed75e381cc33d0313ac84e1af3534a3c3809d",
   "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:f68474a5b14766a45e9e1ee3c662aecc095ca7f7",
   "ArtifactType": "container_image",
@@ -32,7 +32,7 @@
       "ghcr.io/catull/liquibase/liquibase-liquibase:f68474a5b14766a45e9e1ee3c662aecc095ca7f7"
     ],
     "RepoDigests": [
-      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:59593374dfa0c4923e3e82ad73f680a16753521b4293f399e73b9e687b13c454"
+      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:07aca6b1e1fb3f940778573a64594c79144d2a50837cb19b18abdd7982a0df8c"
     ],
     "Reference": "ghcr.io/catull/liquibase/liquibase-liquibase:f68474a5b14766a45e9e1ee3c662aecc095ca7f7",
     "ImageConfig": {
