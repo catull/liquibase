@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T14:10:08Z",
+  "lastUpdated": "2026-12-17T16:24:30Z",
   "images": {
     "liquibase/liquibase": [
       "5.0.5",
@@ -117,7 +117,7 @@
     "liquibase/liquibase:4.29.1": "success",
     "liquibase/liquibase:4.3.0": "success",
     "liquibase/liquibase:4.3.2": "success",
-    "liquibase/liquibase:4.3.3": "failed",
+    "liquibase/liquibase:4.3.3": "success",
     "liquibase/liquibase:4.3.4": "success",
     "liquibase/liquibase:4.3.5": "success",
     "liquibase/liquibase:4.4.0": "success",
