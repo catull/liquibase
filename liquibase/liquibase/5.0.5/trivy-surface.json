@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a284cb-c58f-7e87-9342-5952c7924203",
-  "CreatedAt": "2026-12-17T16:17:56.623953786Z",
+  "ReportID": "01a289e6-e799-79af-9fb6-d5463a07af3d",
+  "CreatedAt": "2026-12-18T16:05:40.889636054Z",
   "ArtifactID": "sha256:42082846d9744a0d6f1eeb44e905dc861e3ba982902c278dbb65c2c12928bb38",
   "ArtifactName": "liquibase/liquibase:5.0.5",
   "ArtifactType": "container_image",
@@ -10621,6 +10621,7 @@
             "CWE-88"
           ],
           "VendorSeverity": {
+            "amazon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -10632,6 +10633,7 @@
           },
           "References": [
             "http://www.openwall.com/lists/oss-security/2026/12/15/1",
+            "https://access.redhat.com/errata/RHSA-2026:117530",
             "https://access.redhat.com/security/cve/CVE-2026-150246",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2596984",
             "https://github.com/Hexxit6/lpe-prefix-symlink",
@@ -10642,7 +10644,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-150246"
           ],
           "PublishedDate": "2026-12-15T18:17:58.823Z",
-          "LastModifiedDate": "2026-12-16T17:17:56.037Z"
+          "LastModifiedDate": "2026-12-18T04:18:18.493Z"
         },
         {
           "VulnerabilityID": "CVE-2026-150246",
@@ -10674,6 +10676,7 @@
             "CWE-88"
           ],
           "VendorSeverity": {
+            "amazon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -10685,6 +10688,7 @@
           },
           "References": [
             "http://www.openwall.com/lists/oss-security/2026/12/15/1",
+            "https://access.redhat.com/errata/RHSA-2026:117530",
             "https://access.redhat.com/security/cve/CVE-2026-150246",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2596984",
             "https://github.com/Hexxit6/lpe-prefix-symlink",
@@ -10695,7 +10699,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-150246"
           ],
           "PublishedDate": "2026-12-15T18:17:58.823Z",
-          "LastModifiedDate": "2026-12-16T17:17:56.037Z"
+          "LastModifiedDate": "2026-12-18T04:18:18.493Z"
         }
       ]
     },
@@ -10934,7 +10938,7 @@
             "URL": "https://pkg.go.dev/vuln/"
           },
           "Fingerprint": "sha256:f9139b033caa51d667b04c8415b8e0ad0fe5350be454aab5e887877e16c6dc28",
-          "Title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ...",
+          "Title": "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion",
           "Description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
           "Severity": "HIGH",
           "CweIDs": [
@@ -10942,9 +10946,18 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
-            "oracle-oval": 3
+            "azure": 3,
+            "oracle-oval": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
           },
           "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-97044",
             "https://advisory.echohq.com/cve/CVE-2026-97044",
             "https://go.dev/cl/851666",
             "https://go.dev/cl/851765",
@@ -10954,7 +10967,9 @@
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97044.html",
             "https://linux.oracle.com/errata/ELSA-2026-115888.html",
-            "https://pkg.go.dev/vuln/GO-2026-7051"
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "https://pkg.go.dev/vuln/GO-2026-7051",
+            "https://www.cve.org/CVERecord?id=CVE-2026-97044"
           ],
           "PublishedDate": "2026-12-10T22:21:08.41Z",
           "LastModifiedDate": "2026-12-15T19:19:46.767Z"
@@ -10992,6 +11007,7 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "azure": 2,
             "oracle-oval": 3
           },
           "References": [
@@ -11004,6 +11020,7 @@
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97047.html",
             "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-97047",
             "https://pkg.go.dev/vuln/GO-2026-7052"
           ],
           "PublishedDate": "2026-12-10T22:21:08.54Z",
