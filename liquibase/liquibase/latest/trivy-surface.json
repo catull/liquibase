@@ -3,10 +3,10 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a28966-a1a5-7627-89a2-b0b3f9777f8f",
-  "CreatedAt": "2026-12-18T13:45:34.373404516Z",
+  "ReportID": "01a2997f-3f08-7e1f-a4b3-9f4836420bbb",
+  "CreatedAt": "2026-12-21T16:46:22.984926987Z",
   "ArtifactID": "sha256:3918aae5bbc553ae13403e7192ea16cd1b108d203abd3170d67710bde8788428",
-  "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:f68474a5b14766a45e9e1ee3c662aecc095ca7f7",
+  "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98",
   "ArtifactType": "container_image",
   "Metadata": {
     "Size": 325692928,
@@ -29,12 +29,12 @@
       "sha256:4411976221adf326c6fff6c08bd2ce66106e25d98fa529a7fb1b5170777b701b"
     ],
     "RepoTags": [
-      "ghcr.io/catull/liquibase/liquibase-liquibase:f68474a5b14766a45e9e1ee3c662aecc095ca7f7"
+      "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98"
     ],
     "RepoDigests": [
-      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:34247644bf3bb06ce0580cdcabafec9b6264b95edb641d7a3a13c034bd020877"
+      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:2e3c529233231a6aa9afadb703fed314b2752c29c5a5ff05bf4190a4f4102ad9"
     ],
-    "Reference": "ghcr.io/catull/liquibase/liquibase-liquibase:f68474a5b14766a45e9e1ee3c662aecc095ca7f7",
+    "Reference": "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98",
     "ImageConfig": {
       "architecture": "amd64",
       "created": "2026-12-18T13:43:40.73783692Z",
@@ -340,7 +340,7 @@
   },
   "Results": [
     {
-      "Target": "ghcr.io/catull/liquibase/liquibase-liquibase:f68474a5b14766a45e9e1ee3c662aecc095ca7f7 (ubuntu 24.04)",
+      "Target": "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98 (ubuntu 24.04)",
       "Class": "os-pkgs",
       "Type": "ubuntu",
       "Packages": [
@@ -10834,10 +10834,15 @@
           "VendorSeverity": {
             "amazon": 3,
             "azure": 3,
+            "bitnami": 3,
             "oracle-oval": 3,
             "redhat": 3
           },
           "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
             "redhat": {
               "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
               "V3Score": 7.5
@@ -10859,59 +10864,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-97044"
           ],
           "PublishedDate": "2026-12-10T22:21:08.41Z",
-          "LastModifiedDate": "2026-12-15T19:19:46.767Z"
-        },
-        {
-          "VulnerabilityID": "CVE-2026-97047",
-          "VendorIDs": [
-            "GO-2026-7052"
-          ],
-          "PkgID": "stdlib@v1.26.11",
-          "PkgName": "stdlib",
-          "PkgIdentifier": {
-            "PURL": "pkg:golang/stdlib@v1.26.11",
-            "UID": "474fa66df61d701"
-          },
-          "InstalledVersion": "v1.26.11",
-          "FixedVersion": "1.26.12, 1.27.5",
-          "Status": "fixed",
-          "Layer": {
-            "Digest": "sha256:3c3276fe2626823ad11fdbe66c96b6bb4498c092e7b216ba4067e0f0a83665ca",
-            "DiffID": "sha256:8e2621045475014ff25b1098951b05a4dcd1575fd050c30b1a4e5d63906ed411"
-          },
-          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97047",
-          "DataSource": {
-            "ID": "govulndb",
-            "Name": "The Go Vulnerability Database",
-            "URL": "https://pkg.go.dev/vuln/"
-          },
-          "Fingerprint": "sha256:d3fb244e545c695a76655ef7e7339e9af480ad6958a442bb003ee0ffb888e63e",
-          "Title": "A malicious backend returning a very large number of trailers could ca ...",
-          "Description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
-          "Severity": "HIGH",
-          "CweIDs": [
-            "CWE-407"
-          ],
-          "VendorSeverity": {
-            "amazon": 3,
-            "azure": 2,
-            "oracle-oval": 3
-          },
-          "References": [
-            "https://advisory.echohq.com/cve/CVE-2026-97047",
-            "https://go.dev/cl/862201",
-            "https://go.dev/cl/868107",
-            "https://go.dev/cl/868481",
-            "https://go.dev/cl/868821",
-            "https://go.dev/issue/82948",
-            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
-            "https://linux.oracle.com/cve/CVE-2026-97047.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-97047",
-            "https://pkg.go.dev/vuln/GO-2026-7052"
-          ],
-          "PublishedDate": "2026-12-10T22:21:08.54Z",
-          "LastModifiedDate": "2026-12-15T19:19:47.487Z"
+          "LastModifiedDate": "2026-12-18T23:23:48.647Z"
         },
         {
           "VulnerabilityID": "CVE-2026-97048",
@@ -10946,7 +10899,14 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "bitnami": 3,
             "oracle-oval": 3
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
           },
           "References": [
             "https://go.dev/cl/870223",
@@ -10954,10 +10914,11 @@
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97048.html",
             "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-97048",
             "https://pkg.go.dev/vuln/GO-2026-7037"
           ],
           "PublishedDate": "2026-12-10T22:21:08.653Z",
-          "LastModifiedDate": "2026-12-15T19:19:48.137Z"
+          "LastModifiedDate": "2026-12-18T23:23:48.647Z"
         },
         {
           "VulnerabilityID": "CVE-2026-97049",
@@ -10992,7 +10953,14 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "bitnami": 2,
             "oracle-oval": 3
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
           },
           "References": [
             "https://go.dev/cl/870224",
@@ -11000,10 +10968,11 @@
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97049.html",
             "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-97049",
             "https://pkg.go.dev/vuln/GO-2026-7039"
           ],
           "PublishedDate": "2026-12-10T22:21:08.75Z",
-          "LastModifiedDate": "2026-12-16T16:20:00.517Z"
+          "LastModifiedDate": "2026-12-18T23:23:48.647Z"
         },
         {
           "VulnerabilityID": "CVE-2026-97053",
@@ -11038,7 +11007,14 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "bitnami": 1,
             "oracle-oval": 3
+          },
+          "CVSS": {
+            "bitnami": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 3.7
+            }
           },
           "References": [
             "https://go.dev/cl/865664",
@@ -11048,10 +11024,11 @@
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97053.html",
             "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-97053",
             "https://pkg.go.dev/vuln/GO-2026-7049"
           ],
           "PublishedDate": "2026-12-10T22:21:08.98Z",
-          "LastModifiedDate": "2026-12-15T19:19:49.403Z"
+          "LastModifiedDate": "2026-12-18T23:23:48.647Z"
         }
       ]
     }
