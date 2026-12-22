@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a29a20-17d9-72b1-a249-6267f3e5f08c",
-  "CreatedAt": "2026-12-21T19:42:04.249178069Z",
+  "ReportID": "01a29ec8-b94d-7413-967f-e1fb290a5931",
+  "CreatedAt": "2026-12-22T17:24:44.493268327Z",
   "ArtifactID": "sha256:7b429f8e582973cef658d5dc195d13f22f027f43f94ec5adb55ead00434222a6",
   "ArtifactName": "liquibase/liquibase:4.29.1",
   "ArtifactType": "container_image",
@@ -16316,7 +16316,7 @@
             "https://go.dev/issue/83243",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97048.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97048",
             "https://pkg.go.dev/vuln/GO-2026-7037"
           ],
@@ -16370,7 +16370,7 @@
             "https://go.dev/issue/83244",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97049.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97049",
             "https://pkg.go.dev/vuln/GO-2026-7039"
           ],
@@ -16426,7 +16426,7 @@
             "https://go.dev/issue/83349",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97053.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97053",
             "https://pkg.go.dev/vuln/GO-2026-7049"
           ],

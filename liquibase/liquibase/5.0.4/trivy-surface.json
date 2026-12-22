@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a29a20-c50b-724a-92a4-865c6d650642",
-  "CreatedAt": "2026-12-21T19:42:48.587151997Z",
+  "ReportID": "01a29ecc-6b80-758c-bd92-e3a53d274eef",
+  "CreatedAt": "2026-12-22T17:28:46.720365249Z",
   "ArtifactID": "sha256:6cfbd418093a91cac909e24718bc023de5e6825f4ae22c048f814666c2c3fdbe",
   "ArtifactName": "liquibase/liquibase:5.0.4",
   "ArtifactType": "container_image",
@@ -11158,9 +11158,11 @@
             "CWE-88"
           ],
           "VendorSeverity": {
+            "alma": 3,
             "amazon": 3,
             "oracle-oval": 3,
             "redhat": 3,
+            "rocky": 3,
             "ubuntu": 3
           },
           "CVSS": {
@@ -11173,8 +11175,14 @@
             "http://www.openwall.com/lists/oss-security/2026/12/15/1",
             "https://access.redhat.com/errata/RHSA-2026:117530",
             "https://access.redhat.com/errata/RHSA-2026:118837",
+            "https://access.redhat.com/errata/RHSA-2026:121299",
             "https://access.redhat.com/security/cve/CVE-2026-150246",
+            "https://bugzilla.redhat.com/2596984",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2596984",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-150246",
+            "https://errata.almalinux.org/10/ALSA-2026-118837.html",
+            "https://errata.rockylinux.org/RLSA-2026:118837",
             "https://github.com/Hexxit6/lpe-prefix-symlink",
             "https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/157",
             "https://linux.oracle.com/cve/CVE-2026-150246.html",
@@ -11185,7 +11193,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-150246"
           ],
           "PublishedDate": "2026-12-15T18:17:58.823Z",
-          "LastModifiedDate": "2026-12-18T19:17:54.74Z"
+          "LastModifiedDate": "2026-12-22T06:19:38.72Z"
         },
         {
           "VulnerabilityID": "CVE-2026-84782",
@@ -11295,9 +11303,11 @@
             "CWE-88"
           ],
           "VendorSeverity": {
+            "alma": 3,
             "amazon": 3,
             "oracle-oval": 3,
             "redhat": 3,
+            "rocky": 3,
             "ubuntu": 3
           },
           "CVSS": {
@@ -11310,8 +11320,14 @@
             "http://www.openwall.com/lists/oss-security/2026/12/15/1",
             "https://access.redhat.com/errata/RHSA-2026:117530",
             "https://access.redhat.com/errata/RHSA-2026:118837",
+            "https://access.redhat.com/errata/RHSA-2026:121299",
             "https://access.redhat.com/security/cve/CVE-2026-150246",
+            "https://bugzilla.redhat.com/2596984",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2596984",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-150246",
+            "https://errata.almalinux.org/10/ALSA-2026-118837.html",
+            "https://errata.rockylinux.org/RLSA-2026:118837",
             "https://github.com/Hexxit6/lpe-prefix-symlink",
             "https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/157",
             "https://linux.oracle.com/cve/CVE-2026-150246.html",
@@ -11322,7 +11338,7 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-150246"
           ],
           "PublishedDate": "2026-12-15T18:17:58.823Z",
-          "LastModifiedDate": "2026-12-18T19:17:54.74Z"
+          "LastModifiedDate": "2026-12-22T06:19:38.72Z"
         }
       ]
     },
@@ -12876,7 +12892,7 @@
             "https://go.dev/issue/83243",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97048.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97048",
             "https://pkg.go.dev/vuln/GO-2026-7037"
           ],
@@ -12930,7 +12946,7 @@
             "https://go.dev/issue/83244",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97049.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97049",
             "https://pkg.go.dev/vuln/GO-2026-7039"
           ],
@@ -12986,7 +13002,7 @@
             "https://go.dev/issue/83349",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97053.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97053",
             "https://pkg.go.dev/vuln/GO-2026-7049"
           ],
