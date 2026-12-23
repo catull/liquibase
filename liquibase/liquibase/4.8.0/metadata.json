@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-22T17:38:25Z",
+  "scannedAt": "2026-12-23T17:12:20Z",
   "image": "liquibase/liquibase",
   "tag": "4.8.0",
   "status": "success",
   "missing_files": [],
-  "workflowRunId": "51120874911"
+  "workflowRunId": "51387674403"
 }
