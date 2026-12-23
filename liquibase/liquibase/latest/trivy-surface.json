@@ -3,10 +3,10 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a29e3f-0663-7ae3-bb18-f71aff38b898",
-  "CreatedAt": "2026-12-22T14:54:20.259714939Z",
+  "ReportID": "01a2a35d-536d-780a-86c5-28c1330a5acf",
+  "CreatedAt": "2026-12-23T14:45:32.141528714Z",
   "ArtifactID": "sha256:dfde4fd4d51146ca05a185fdda99cccfd48285e35d0d1ef83a4a508185054b0f",
-  "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98",
+  "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:977f2075679bbf9b89dc07f309a067f504118fd6",
   "ArtifactType": "container_image",
   "Metadata": {
     "Size": 327260672,
@@ -29,12 +29,12 @@
       "sha256:1621c7c49e5a9a19825f519c2b341cb7e910005dde9b9a0b9f26276215b0831f"
     ],
     "RepoTags": [
-      "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98"
+      "ghcr.io/catull/liquibase/liquibase-liquibase:977f2075679bbf9b89dc07f309a067f504118fd6"
     ],
     "RepoDigests": [
-      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:e5a56886eda3276db8802f465734fb2840a29e216c7caf048d6f2d9602104ed4"
+      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:e0184c95827fbc63813bee9b6f672851381d1a5996f63387c070fa6ba7cf9a4d"
     ],
-    "Reference": "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98",
+    "Reference": "ghcr.io/catull/liquibase/liquibase-liquibase:977f2075679bbf9b89dc07f309a067f504118fd6",
     "ImageConfig": {
       "architecture": "amd64",
       "created": "2026-12-22T14:52:49.107940134Z",
@@ -340,7 +340,7 @@
   },
   "Results": [
     {
-      "Target": "ghcr.io/catull/liquibase/liquibase-liquibase:9bee59abe3ed12a38b8a953a232f33d47b4d7a98 (ubuntu 24.04)",
+      "Target": "ghcr.io/catull/liquibase/liquibase-liquibase:977f2075679bbf9b89dc07f309a067f504118fd6 (ubuntu 24.04)",
       "Class": "os-pkgs",
       "Type": "ubuntu",
       "Packages": [
@@ -10858,7 +10858,7 @@
             "https://go.dev/issue/82374",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97044.html",
-            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://linux.oracle.com/errata/ELSA-2026-121178.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
             "https://pkg.go.dev/vuln/GO-2026-7051",
             "https://www.cve.org/CVERecord?id=CVE-2026-97044"
@@ -10913,7 +10913,7 @@
             "https://go.dev/issue/83243",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97048.html",
-            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
+            "https://linux.oracle.com/errata/ELSA-2026-121178.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97048",
             "https://pkg.go.dev/vuln/GO-2026-7037"
           ],
@@ -10967,7 +10967,7 @@
             "https://go.dev/issue/83244",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97049.html",
-            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
+            "https://linux.oracle.com/errata/ELSA-2026-121178.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97049",
             "https://pkg.go.dev/vuln/GO-2026-7039"
           ],
@@ -11023,7 +11023,7 @@
             "https://go.dev/issue/83349",
             "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
             "https://linux.oracle.com/cve/CVE-2026-97053.html",
-            "https://linux.oracle.com/errata/ELSA-2026-119834.html",
+            "https://linux.oracle.com/errata/ELSA-2026-121178.html",
             "https://nvd.nist.gov/vuln/detail/CVE-2026-97053",
             "https://pkg.go.dev/vuln/GO-2026-7049"
           ],
