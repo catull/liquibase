@@ -3,9 +3,9 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a2cca8-0ad6-7101-9381-92ad3ad872a7",
-  "CreatedAt": "2026-12-31T15:11:34.614067494Z",
-  "ArtifactID": "sha256:e9dfdb82a4ae536344bc42da8210db7624bf0103053c29c5a1d037ab4bbcd468",
+  "ReportID": "01a2d1eb-3c6e-7cbc-9a28-237a66c3494c",
+  "CreatedAt": "2027-01-01T15:43:04.302836007Z",
+  "ArtifactID": "sha256:d39f328838bbb9c2d32f9250820cf25094f9fcf818a32bd618800406d7f60d4d",
   "ArtifactName": "ghcr.io/catull/liquibase/liquibase-liquibase:6dc70fcab2c09cf869aa6ac34e1dbd821c3b8837",
   "ArtifactType": "container_image",
   "Metadata": {
@@ -14,32 +14,32 @@
       "Family": "ubuntu",
       "Name": "24.04"
     },
-    "ImageID": "sha256:8ce245b41631ec5f639c8207f37ffdb13146ad00c087c718af8ea4976eb08a46",
+    "ImageID": "sha256:80d205ecae93269cef0adc26de582c2eaac381170965e48e194433eb279ef0e6",
     "DiffIDs": [
       "sha256:855889d32447ce372fa8c98ee62f260af318983a1580b4470812cfb1e5a75124",
       "sha256:ae6b75b756ec9cb316953bf51fd04f42acd443bed5520748177f14e62e0f333a",
       "sha256:b159bf4e3be50b342694b18443fa11b6d3678bbe9d957f7ff6064ba5eafb4f31",
       "sha256:b2764b2996b3807481e461e2e0dc2fe1507648b030115c19c7acdf4b49e4cb68",
       "sha256:4ba9be543e05a4db804a4f219e9260a2123ddee8cb02f2dd90aebfea575c7245",
-      "sha256:645e4f1101ec02da37418b059f20ab0c0133da477da2d73433f331b11755e50c",
+      "sha256:127d4dec08007928e73b6aa212e9f94aacbb7c750c500ffc203280f6fec87d3f",
       "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-      "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b",
-      "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e",
-      "sha256:aad0b069fc8ecb32315f2c4596c6e69408c35028886ee2f83109cf5f7b58c8a4",
-      "sha256:9ad4a2a2f489e4db79417d52789e85278f624ad570b478357f7e209ab236b49f",
-      "sha256:6e502906a5cfb6b231d664522fdc4c9bd248d8f8b4c291b47bfbe5a5682847db",
-      "sha256:dc1e447d47b1f4517adb461a272c93f48246b073bc60d48623042be904bb3222"
+      "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c",
+      "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a",
+      "sha256:0bc2df8b1863371fe546844bf04fb4348ea03cefbbf7079b33dc41aa9fde1d45",
+      "sha256:d0b55b7e3fd709b41177184cdce1762c748072fce931f9a65aa340d365c4957f",
+      "sha256:74858ecc2bfb6422a53869914ee2681e2ac06adc88f9eb499c3b6c8d85db39f5",
+      "sha256:75ceef1f3a8dbaa74108f1ccb3a3353bb1da8b5dd030553ff43c5834336b6de3"
     ],
     "RepoTags": [
       "ghcr.io/catull/liquibase/liquibase-liquibase:6dc70fcab2c09cf869aa6ac34e1dbd821c3b8837"
     ],
     "RepoDigests": [
-      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:87614f97ff7b8195c6032eb4004e9c4362c9423d57cfbbc7db237b1340e1119d"
+      "ghcr.io/catull/liquibase/liquibase-liquibase@sha256:ef416b543efd981f0638be2143f429bc847a594a478f0f4a1c8fb2e4b4a509c1"
     ],
     "Reference": "ghcr.io/catull/liquibase/liquibase-liquibase:6dc70fcab2c09cf869aa6ac34e1dbd821c3b8837",
     "ImageConfig": {
       "architecture": "amd64",
-      "created": "2026-12-31T15:10:26.575726578Z",
+      "created": "2027-01-01T15:41:33.709098589Z",
       "history": [
         {
           "created": "2026-12-14T21:28:33.603010795Z",
@@ -116,131 +116,131 @@
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:11.854548763Z",
+          "created": "2027-01-01T15:41:21.43842215Z",
           "created_by": "RUN /bin/sh -c groupadd --gid 1001 liquibase \u0026\u0026     useradd --uid 1001 --gid liquibase --create-home --home-dir /liquibase liquibase \u0026\u0026     chown liquibase:root /liquibase \u0026\u0026     chmod g+rx /liquibase # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:11.862693973Z",
+          "created": "2027-01-01T15:41:21.446167208Z",
           "created_by": "WORKDIR /liquibase",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "ARG LIQUIBASE_VERSION=5.0.5",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "ARG LB_SHA256=215cb40d13d7da1c03241efdb7fbb931d04eddbeeb4c02c538175cfe19607a60",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "RUN |2 LIQUIBASE_VERSION=5.0.5 LB_SHA256=215cb40d13d7da1c03241efdb7fbb931d04eddbeeb4c02c538175cfe19607a60 /bin/sh -c wget -q -O liquibase-${LIQUIBASE_VERSION}.tar.gz \"https://package.liquibase.com/downloads/dockerhub/official/liquibase-${LIQUIBASE_VERSION}.tar.gz\" \u0026\u0026     echo \"$LB_SHA256 *liquibase-${LIQUIBASE_VERSION}.tar.gz\" | sha256sum -c - \u0026\u0026     tar -xzf liquibase-${LIQUIBASE_VERSION}.tar.gz \u0026\u0026     rm liquibase-${LIQUIBASE_VERSION}.tar.gz \u0026\u0026     chown -R liquibase:liquibase /liquibase \u0026\u0026     chown liquibase:root /liquibase \u0026\u0026     ln -s /liquibase/liquibase /usr/local/bin/liquibase \u0026\u0026     ln -s /liquibase/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh \u0026\u0026     liquibase --version # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "ARG LPM_VERSION=0.3.10",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "ARG LPM_SHA256=a8ea13a48d8c9f8654223e11ae4bbfd2b524d8a0e998226e834ed46c074bf29d",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "ARG LPM_SHA256_ARM=5a06deaa8883a9bff14b62d1dd0b08875d1d65c2e5892aae8e8f1f6688dd2c93",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "LABEL org.opencontainers.image.description=Liquibase Container Image",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "LABEL org.opencontainers.image.licenses=FSL-1.1-ALv2",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "LABEL org.opencontainers.image.vendor=Liquibase",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "LABEL org.opencontainers.image.version=5.0.5",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:13.443236134Z",
+          "created": "2027-01-01T15:41:22.647344241Z",
           "created_by": "LABEL org.opencontainers.image.documentation=https://docs.liquibase.com",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:24.545469115Z",
+          "created": "2027-01-01T15:41:32.779377379Z",
           "created_by": "RUN |5 LIQUIBASE_VERSION=5.0.5 LB_SHA256=215cb40d13d7da1c03241efdb7fbb931d04eddbeeb4c02c538175cfe19607a60 LPM_VERSION=0.3.10 LPM_SHA256=a8ea13a48d8c9f8654223e11ae4bbfd2b524d8a0e998226e834ed46c074bf29d LPM_SHA256_ARM=5a06deaa8883a9bff14b62d1dd0b08875d1d65c2e5892aae8e8f1f6688dd2c93 /bin/sh -c apt-get update \u0026\u0026     DEBIAN_FRONTEND=noninteractive apt-get -yqq upgrade \u0026\u0026     apt-get -yqq install unzip --no-install-recommends \u0026\u0026     rm -rf /var/lib/apt/lists/* \u0026\u0026     mkdir /liquibase/bin \u0026\u0026     arch=\"$(dpkg --print-architecture)\" \u0026\u0026     case \"$arch\" in     amd64)  DOWNLOAD_ARCH=\"\"  ;;     arm64)  DOWNLOAD_ARCH=\"-arm64\" \u0026\u0026 LPM_SHA256=$LPM_SHA256_ARM ;;     *) echo \u003e\u00262 \"error: unsupported architecture '$arch'\" \u0026\u0026 exit 1 ;;     esac \u0026\u0026 wget -q -O lpm-${LPM_VERSION}-linux${DOWNLOAD_ARCH}.zip \"https://github.com/liquibase/liquibase-package-manager/releases/download/v${LPM_VERSION}/lpm-${LPM_VERSION}-linux${DOWNLOAD_ARCH}.zip\" \u0026\u0026     echo \"$LPM_SHA256 *lpm-${LPM_VERSION}-linux${DOWNLOAD_ARCH}.zip\" | sha256sum -c - \u0026\u0026     unzip lpm-${LPM_VERSION}-linux${DOWNLOAD_ARCH}.zip -d bin/ \u0026\u0026     rm lpm-${LPM_VERSION}-linux${DOWNLOAD_ARCH}.zip \u0026\u0026     apt-get purge -y --auto-remove unzip \u0026\u0026     ln -s /liquibase/bin/lpm /usr/local/bin/lpm \u0026\u0026     lpm --version # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:24.568269317Z",
+          "created": "2027-01-01T15:41:32.795272151Z",
           "created_by": "COPY distrust-emsign.sh /tmp/ # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:26.55642208Z",
+          "created": "2027-01-01T15:41:33.690326405Z",
           "created_by": "RUN |5 LIQUIBASE_VERSION=5.0.5 LB_SHA256=215cb40d13d7da1c03241efdb7fbb931d04eddbeeb4c02c538175cfe19607a60 LPM_VERSION=0.3.10 LPM_SHA256=a8ea13a48d8c9f8654223e11ae4bbfd2b524d8a0e998226e834ed46c074bf29d LPM_SHA256_ARM=5a06deaa8883a9bff14b62d1dd0b08875d1d65c2e5892aae8e8f1f6688dd2c93 /bin/sh -c sh /tmp/distrust-emsign.sh \"$JAVA_HOME\" \u0026\u0026     rm /tmp/distrust-emsign.sh \u0026\u0026     sed -i -E 's#^(mozilla/(emSign_|Comodo_AAA_Services_root))#!\\1#' /etc/ca-certificates.conf \u0026\u0026     update-ca-certificates --fresh \u0026\u0026     ! ls /etc/ssl/certs | grep -iE 'emsign|comodo_aaa' # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:26.55642208Z",
+          "created": "2027-01-01T15:41:33.690326405Z",
           "created_by": "ENV LIQUIBASE_HOME=/liquibase",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:26.55642208Z",
+          "created": "2027-01-01T15:41:33.690326405Z",
           "created_by": "ENV DOCKER_LIQUIBASE=true",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:26.566496262Z",
+          "created": "2027-01-01T15:41:33.704431707Z",
           "created_by": "COPY docker-entrypoint.sh ./ # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:26.575726578Z",
+          "created": "2027-01-01T15:41:33.709098589Z",
           "created_by": "COPY liquibase.docker.properties ./ # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-12-31T15:10:26.575726578Z",
+          "created": "2027-01-01T15:41:33.709098589Z",
           "created_by": "USER liquibase:liquibase",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:26.575726578Z",
+          "created": "2027-01-01T15:41:33.709098589Z",
           "created_by": "ENTRYPOINT [\"/liquibase/docker-entrypoint.sh\"]",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-12-31T15:10:26.575726578Z",
+          "created": "2027-01-01T15:41:33.709098589Z",
           "created_by": "CMD [\"--help\"]",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
@@ -255,14 +255,14 @@
           "sha256:b159bf4e3be50b342694b18443fa11b6d3678bbe9d957f7ff6064ba5eafb4f31",
           "sha256:b2764b2996b3807481e461e2e0dc2fe1507648b030115c19c7acdf4b49e4cb68",
           "sha256:4ba9be543e05a4db804a4f219e9260a2123ddee8cb02f2dd90aebfea575c7245",
-          "sha256:645e4f1101ec02da37418b059f20ab0c0133da477da2d73433f331b11755e50c",
+          "sha256:127d4dec08007928e73b6aa212e9f94aacbb7c750c500ffc203280f6fec87d3f",
           "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
-          "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b",
-          "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e",
-          "sha256:aad0b069fc8ecb32315f2c4596c6e69408c35028886ee2f83109cf5f7b58c8a4",
-          "sha256:9ad4a2a2f489e4db79417d52789e85278f624ad570b478357f7e209ab236b49f",
-          "sha256:6e502906a5cfb6b231d664522fdc4c9bd248d8f8b4c291b47bfbe5a5682847db",
-          "sha256:dc1e447d47b1f4517adb461a272c93f48246b073bc60d48623042be904bb3222"
+          "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c",
+          "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a",
+          "sha256:0bc2df8b1863371fe546844bf04fb4348ea03cefbbf7079b33dc41aa9fde1d45",
+          "sha256:d0b55b7e3fd709b41177184cdce1762c748072fce931f9a65aa340d365c4957f",
+          "sha256:74858ecc2bfb6422a53869914ee2681e2ac06adc88f9eb499c3b6c8d85db39f5",
+          "sha256:75ceef1f3a8dbaa74108f1ccb3a3353bb1da8b5dd030553ff43c5834336b6de3"
         ]
       },
       "config": {
@@ -322,8 +322,8 @@
       },
       {
         "Size": 23552,
-        "Digest": "sha256:a8be6edb08184bb6047d7a46dd7a778d32be2e33591d4a8128de9c25dca4273e",
-        "DiffID": "sha256:645e4f1101ec02da37418b059f20ab0c0133da477da2d73433f331b11755e50c"
+        "Digest": "sha256:e9542f7199de7d4db50a087ae0c48c30c3e81fe64865091aafbae11a41dcec32",
+        "DiffID": "sha256:127d4dec08007928e73b6aa212e9f94aacbb7c750c500ffc203280f6fec87d3f"
       },
       {
         "Size": 1024,
@@ -332,33 +332,33 @@
       },
       {
         "Size": 10074112,
-        "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-        "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+        "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+        "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
       },
       {
         "Size": 63644672,
-        "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-        "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+        "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+        "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
       },
       {
         "Size": 7680,
-        "Digest": "sha256:3e8088fdd38c7f1e50fc4573ea6ac4e54c5c4476271d8f4e8d310bd3f7e4407d",
-        "DiffID": "sha256:aad0b069fc8ecb32315f2c4596c6e69408c35028886ee2f83109cf5f7b58c8a4"
+        "Digest": "sha256:52bc30d0e262c3dc2c75b1570583760c726790186b4f4d61cfc4b2c9a7ce29da",
+        "DiffID": "sha256:0bc2df8b1863371fe546844bf04fb4348ea03cefbbf7079b33dc41aa9fde1d45"
       },
       {
         "Size": 449536,
-        "Digest": "sha256:03ddbc98c75e6ead5fb26eadf693025c1f8a58c34ad5f79a08c402176f7c9bbc",
-        "DiffID": "sha256:9ad4a2a2f489e4db79417d52789e85278f624ad570b478357f7e209ab236b49f"
+        "Digest": "sha256:49a51fecba1f2fb318f5a3bf24d25ff15bcb1d72ed347c861d318147e80cc224",
+        "DiffID": "sha256:d0b55b7e3fd709b41177184cdce1762c748072fce931f9a65aa340d365c4957f"
       },
       {
         "Size": 7168,
-        "Digest": "sha256:339bdef1a144bc3e2c440c74e77788878197e0cdcf34f6a4b18ec9ce0cf6805a",
-        "DiffID": "sha256:6e502906a5cfb6b231d664522fdc4c9bd248d8f8b4c291b47bfbe5a5682847db"
+        "Digest": "sha256:51a3895320b12641a1d12c46c407790b07317713f2e82506f5560349fa83ae1e",
+        "DiffID": "sha256:74858ecc2bfb6422a53869914ee2681e2ac06adc88f9eb499c3b6c8d85db39f5"
       },
       {
         "Size": 2560,
-        "Digest": "sha256:b07cee5b879e22d65b40ac40927f99c678fa1088abeb518458c49c96bef242f6",
-        "DiffID": "sha256:dc1e447d47b1f4517adb461a272c93f48246b073bc60d48623042be904bb3222"
+        "Digest": "sha256:7399c6187e004376cc937e4bd50e4493e784f35e6e8902c51fad7f01efe76030",
+        "DiffID": "sha256:75ceef1f3a8dbaa74108f1ccb3a3353bb1da8b5dd030553ff43c5834336b6de3"
       }
     ]
   },
@@ -1362,8 +1362,8 @@
             "zlib1g@1:1.3.dfsg-3.1ubuntu2.3"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/bin/curl",
@@ -1826,8 +1826,8 @@
             "tar@1.35+dfsg-3ubuntu0.5"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/bin/dpkg",
@@ -3494,8 +3494,8 @@
             "libc6@2.39-0ubuntu8.14"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/bin/getconf",
@@ -3557,8 +3557,8 @@
             "libgcc-s1@14.2.0-4ubuntu2~24.04.2"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/gconv/ANSI_X3.110.so",
@@ -4046,8 +4046,8 @@
             "zlib1g@1:1.3.dfsg-3.1ubuntu2.3"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/libcurl.so.4.8.0",
@@ -4161,8 +4161,8 @@
             "libc6@2.39-0ubuntu8.14"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1",
@@ -4584,8 +4584,8 @@
             "libkrb5support0@1.20.1-6ubuntu2.13"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2.2",
@@ -4708,8 +4708,8 @@
             "libkrb5support0@1.20.1-6ubuntu2.13"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1",
@@ -4783,8 +4783,8 @@
             "libssl3t64@3.0.13-0ubuntu3.18"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/krb5/plugins/preauth/spake.so",
@@ -4820,8 +4820,8 @@
             "libc6@2.39-0ubuntu8.14"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/libkrb5support.so.0.1",
@@ -6244,8 +6244,8 @@
             "libc6@2.39-0ubuntu8.14"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/lib/x86_64-linux-gnu/libsqlite3.so.0.8.6",
@@ -6780,8 +6780,8 @@
             "libc-bin@2.39-0ubuntu8.14"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/sbin/locale-gen",
@@ -7436,8 +7436,8 @@
             "Class": "official"
           },
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/bin/faillog",
@@ -8186,8 +8186,8 @@
             "libsemanage2@3.5-1build5"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/bin/chage",
@@ -8533,8 +8533,8 @@
             "Class": "official"
           },
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/bin/perl",
@@ -10560,8 +10560,8 @@
             "zlib1g@1:1.3.dfsg-3.1ubuntu2.3"
           ],
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "InstalledFiles": [
             "/usr/bin/wget",
@@ -10627,8 +10627,8 @@
           },
           "Version": "2.5.252",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/h2.jar",
           "AnalyzedBy": "jar"
@@ -10641,8 +10641,8 @@
           },
           "Version": "5.12.0",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/opencsv.jar",
           "AnalyzedBy": "jar"
@@ -10655,8 +10655,8 @@
           },
           "Version": "2.22.0",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/commons-io.jar",
           "AnalyzedBy": "jar"
@@ -10669,8 +10669,8 @@
           },
           "Version": "4.7.7",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/picocli.jar",
           "AnalyzedBy": "jar"
@@ -10683,8 +10683,8 @@
           },
           "Version": "4.6.0",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/commons-collections4.jar",
           "AnalyzedBy": "jar"
@@ -10697,8 +10697,8 @@
           },
           "Version": "3.22.0",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/commons-lang3.jar",
           "AnalyzedBy": "jar"
@@ -10711,8 +10711,8 @@
           },
           "Version": "1.15.0",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/commons-text.jar",
           "AnalyzedBy": "jar"
@@ -10725,8 +10725,8 @@
           },
           "Version": "5.0.5",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/liquibase-core.jar",
           "AnalyzedBy": "jar"
@@ -10739,8 +10739,8 @@
           },
           "Version": "2.7",
           "Layer": {
-            "Digest": "sha256:815bc3dc2244ca3ddcdfc7cce48bc5716cf522335e221f1e976fdc5e5c6e74cc",
-            "DiffID": "sha256:6b183bf6e0460dd62d6a76036b889d842beb8aa2ce92fd0eb2278c1fd2bc455b"
+            "Digest": "sha256:7eb4f8500ddae2cc996e96895056015a314d8f9d3b2bb297d3aabb61b45adf93",
+            "DiffID": "sha256:4f259955186337f57f148c4e481c4b1fb9bea0fe8b066cdb9857c258d83f1f0c"
           },
           "FilePath": "liquibase/internal/lib/snakeyaml.jar",
           "AnalyzedBy": "jar"
@@ -10762,8 +10762,8 @@
           "Version": "v1.26.12",
           "Relationship": "direct",
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "AnalyzedBy": "gobinary"
         },
@@ -10776,8 +10776,8 @@
           },
           "Version": "v1.9.0",
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "AnalyzedBy": "gobinary"
         },
@@ -10790,8 +10790,8 @@
           },
           "Version": "v1.10.2",
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "AnalyzedBy": "gobinary"
         },
@@ -10804,8 +10804,8 @@
           },
           "Version": "v1.0.9",
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "AnalyzedBy": "gobinary"
         },
@@ -10817,8 +10817,8 @@
             "UID": "13ea817821fe4afd"
           },
           "Layer": {
-            "Digest": "sha256:d75c99ca074e4544e4fa38432e1f08cb751965ff020384354e5812094c9672f2",
-            "DiffID": "sha256:de9e4ba4a3c2903659a1a8ec744225a9a79cdf45e20614ba38446b87aef8ac8e"
+            "Digest": "sha256:52daa5f077898bef5c065246a02bf8f99e5d9d2b631b77a630adb58803754c39",
+            "DiffID": "sha256:bc84e56fb353b0acda5f2df039e72372e986d24cf410c416f28a5093cc54ad9a"
           },
           "AnalyzedBy": "gobinary"
         }
